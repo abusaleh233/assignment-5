@@ -26,8 +26,6 @@ getElement("emargency-box").addEventListener("click",function(e){
         
         const cardTitle = callBtn.parentNode.parentNode.children[1].children[0].innerText;
         const serviceNumber = callBtn.parentNode.parentNode.children[1].children[2].innerText;
-        const coinCount = callBtn.parentNode.parentNode.parentNode.parentNode.parentNode.parentNode.parentNode.children[0].children[0].children[1].children[1].children[0].innerText;
-        
         
 
         const totalCoin = getElement("coin-counts").innerText;
